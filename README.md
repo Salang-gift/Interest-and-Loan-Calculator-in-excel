@@ -78,36 +78,6 @@ It was designed for **non-technical users**: a home-page dashboard links to ever
 
 ---
 
-## 🛠️ Skills Demonstrated
-
-- Time value of money: interest rate conversions, future and present value, annuities and loan amortisation
-- Advanced Excel: dropdowns (data validation), date functions, linked sheets, dynamic charts
-- Designing tools for non-technical users: clear inputs, navigation and instructions
-- Documenting a tool so others can use it
-
----
-
-## 📂 Repository Contents
-
-```
-├── Interest_Loan_Calculator.xlsx    # The Excel calculator
-├── Interest_calculator.pptx         # Presentation explaining each sheet
-├── images/                          # Screenshots used in this README
-└── README.md
-```
-
-> Rename the file names above to match your uploaded files.
-
----
-
 ## 👤 Author
 
 **Salang Gift**
-BSc Business Analytics (Data Science), North-West University
-
-<p>
-  <a href="mailto:salanggift69@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/Salang-gift"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
-⭐ If you found this useful, feel free to star the repo.
